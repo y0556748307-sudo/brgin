@@ -1,0 +1,23 @@
+
+.album{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+text-align: center;
+margin: 2rem;
+}
+.page{
+border: 2px solid;
+text-align: center;
+padding: 5rem;
+width: 30vw;
+height: 30vw;
+}
+.img{
+width: 30vw;
+height: auto;
+}
+.p{
+font-size: 2ram;
+}
